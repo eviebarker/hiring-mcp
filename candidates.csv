@@ -1,0 +1,13 @@
+id,name,role,status,applied_date,notes
+1,Lucy Chen,Software Engineer,interviewing,2026-01-15,Strong Python background; passed technical screen
+2,Tim Bradford,Product Manager,offer,2026-01-10,Excellent product sense; offer extended 2026-02-20
+3,Donna Noble,Designer,applied,2026-02-28,Portfolio looks promising; awaiting review
+4,Dean Winchester,Software Engineer,rejected,2026-01-05,Good culture fit but lacked required distributed systems experience
+5,Hermione Granger,Data Scientist,interviewing,2026-02-01,Currently in final round; strong ML portfolio
+6,Ben Robinson,Software Engineer,applied,2026-03-01,Referred by Tim Bradford; resume under review
+7,Roy Kent,Designer,offer,2026-01-20,Senior UX role; offer accepted 2026-02-15
+8,Ted Lasso,Product Manager,rejected,2026-01-25,Lacked B2B SaaS experience needed for the role
+9,John Watson,Software Engineer,interviewing,2026-02-10,Completing take-home assignment; strong systems design interview
+10,Jake Peralta,Data Scientist,applied,2026-03-05,PhD candidate; specialises in NLP and LLMs
+11,Sam Winchester,Designer,interviewing,2026-02-18,Second round scheduled for next week; great portfolio
+12,Rose Tyler,Software Engineer,rejected,2026-02-05,Withdrew after receiving another offer
