@@ -93,6 +93,7 @@ Fully quit and reopen Claude Desktop. If it doesn't connect, check settings > de
 `get_all_candidates` — returns everyone
 `get_candidate_by_name` — partial name search, case-insensitive
 `filter_candidates_by_status` — one of `applied`, `interviewing`, `offer`, `rejected`
+`filter_candidates_by_role` — partial role search, e.g. "engineer", "designer"
 `get_candidate_profile` — full profile by ID
 `summarise_pipeline` — count by status
 

@@ -2,7 +2,7 @@
 hiring-mcp — MCP server for a mock hiring pipeline.
 
 Reads candidate data from candidates.csv on startup and exposes it via
-5 tools. Can be used with the included terminal client (client.py) or
+6 tools. Can be used with the included terminal client (client.py) or
 connected to Claude Desktop — both use stdio transport.
 """
 
@@ -112,6 +112,21 @@ def get_candidate_profile(candidate_id: str) -> dict:
             return candidate
 
     return {"error": f"No candidate found with ID '{candidate_id}'."}
+
+
+@mcp.tool()
+def filter_candidates_by_role(role: str) -> list[dict]:
+    """
+    Return all candidates applying for a given role (case-insensitive, partial match).
+
+    Args:
+        role: Role to search for, e.g. "engineer", "designer", "product manager".
+
+    Returns:
+        A list of matching candidate objects, or an empty list if none found.
+    """
+    query = role.strip().lower()
+    return [c for c in CANDIDATES if query in c["role"].lower()]
 
 
 @mcp.tool()
